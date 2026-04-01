@@ -175,8 +175,6 @@ This project is open-source and available under the MIT License.
 ## 👨‍💻 Author
 
 **SUNIL**
-AI / ML Enthusiast | Computer Vision Developer
-
 ---
 
 ## ⭐ If you like this project
